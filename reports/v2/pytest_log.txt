@@ -1,0 +1,8 @@
+........................................................................ [ 66%]
+....................................                                     [100%]
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.12.10-final-0 _______________
+
+Coverage JSON written to file EduParking_STLab03\reports\v2\coverage.json
+- Generated html report: filEduParking_STLab03/reports/v2/pytest_report.html -
+108 passed in 0.90s

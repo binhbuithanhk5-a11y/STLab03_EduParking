@@ -1,0 +1,11 @@
+﻿mutant,killed,result (bộ test của em),killed bởi test yếu demo_coverage
+M1: bỏ mức trần,True,"4 failed, 104 passed in 0.80s",False
+M2: bãi đầy muộn 1 xe (>= thành >),True,"3 failed, 105 passed in 0.84s",False
+M3: nợ đúng 100.000 vẫn được vào,True,"2 failed, 106 passed in 0.91s",False
+M4: doanh thu không cộng dồn,True,"2 failed, 106 passed in 0.81s",False
+M5: làm tròn xuống thay vì lên,True,"6 failed, 102 passed in 0.83s",False
+M6: giờ gửi 0 được chấp nhận,True,"2 failed, 106 passed in 0.76s",False
+M7: check-out giảm 2 xe,True,"4 failed, 104 passed in 0.87s",False
+M8: gói đầu xe máy 5 giờ thay vì 4,True,"7 failed, 101 passed in 0.89s",False
+M9: trần xe hơi 250.000,True,"1 failed, 107 passed in 0.82s",False
+M10: phụ thu mất vé 40.000,True,"4 failed, 104 passed in 0.85s",False
